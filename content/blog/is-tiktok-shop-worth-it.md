@@ -47,7 +47,7 @@ More than a feed channel, and the difference is the whole decision for a two-per
 
 That is by design. Discovery-led selling only works while you keep feeding it.
 
-Our view: if the honest answer to Gate 2 is one video a week made by whoever has a spare hour, TikTok Shop will read as a failed channel when it was really an under-resourced one. A feed channel does not punish you the same way, because a product listing keeps working on a quiet week.
+Our view: if the honest answer to Gate 2 is one video a week made by whoever has a spare hour, TikTok Shop will read as a failed channel when it was really an under-resourced one. A feed channel does not punish you the same way, because a product listing keeps working on a quiet week. If you stay on feed channels, [static vs video ads for a lean team](/blog/static-vs-video-ads) covers which format to make first.
 
 ## How do TikTok Shop, Google Shopping and Amazon compare on cost and effort?
 
