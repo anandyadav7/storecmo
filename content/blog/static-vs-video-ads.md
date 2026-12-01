@@ -24,7 +24,7 @@ So the decision rule is a count, not a preference. Pick the number you can actua
 
 ## How many variations does a test need on a small ad budget?
 
-On a small budget, every extra variation takes spend away from the others, so a short list of distinct angles is easier to read than a long one. A short list of genuinely different angles, each with a usable version for the placement's main aspect ratio, is a test. A long list of near-identical crops is not.
+On a small budget, every extra variation takes spend away from the others, so a short list of distinct angles is easier to read than a long one. A short list of genuinely different angles, each with a usable version for the placement's main aspect ratio, is a test. A long list of near-identical crops is not. Budget allocation across those variations matters too, and [CBO vs ABO on a small Meta ads budget](/blog/cbo-vs-abo) covers how to structure spend while testing.
 
 Google's own structure leans this way. [Google's Performance Max documentation](https://support.google.com/google-ads/answer/10724817?hl=en) says the assets you provide, such as images and data feeds, are combined with Google AI to serve across all available inventory, using AI predictions about ads, audiences and creative combinations to optimize toward conversions. You supply distinct raw material; the combinations are not yours to hand-build. That changes what a "variation" costs you: one strong new image or one new video cut can feed many rendered ads.
 
