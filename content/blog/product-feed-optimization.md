@@ -53,7 +53,7 @@ A workable pattern is brand, then product type, then the distinguishing variant 
 
 Rewrite the top twenty sellers by hand first. Everything below the top twenty can wait for a rule applied in bulk.
 
-If you are weighing whether to put that same catalog effort into TikTok Shop instead, run the numbers first in our piece on [whether TikTok Shop is worth it for a small ecommerce brand](/blog/is-tiktok-shop-worth-it).
+If you are weighing whether to put that same catalog effort into TikTok Shop instead, run the numbers first in our piece on [whether TikTok Shop is worth it for a small ecommerce brand](/blog/is-tiktok-shop-worth-it). The same cleaned titles also feed Pinterest's catalog, and our guide to [Pinterest for ecommerce](/blog/pinterest-for-ecommerce) covers when that channel earns a lean store's hour.
 
 ## What makes a product image fail, and what can you check yourself?
 
