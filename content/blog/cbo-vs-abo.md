@@ -97,7 +97,7 @@ Admin time follows the same split. ABO means you set and adjust budgets yourself
 
 Three ways. If no event in your funnel can reach around 50 a week at your spend level, neither CBO nor ABO fixes anything. The constraint is budget or offer, not campaign structure, and the honest move is to spend the next month on conversion work and repeat purchases instead. Our guide to [building a marketing strategy on a small budget](/blog/ecommerce-marketing-strategy-small-budget) argues for that order, since conversion work costs time rather than money.
 
-Second, the rule assumes comparable audiences. Put a large retargeting pool and a broad prospecting audience in the same CBO campaign and the larger one will tend to take the budget, which is exactly the lopsidedness ConvertBomb warns about.
+Second, the rule assumes comparable audiences. Put a large retargeting pool and a broad prospecting audience in the same CBO campaign and the larger one will tend to take the budget, which is exactly the lopsidedness ConvertBomb warns about. Our guide to [retargeting audience size](/blog/retargeting-audience-size) covers when a warm pool is too thin to run on its own.
 
 Third, platform details move. The ConvertBomb guide dates from October 2024, and both it and the ads.expert threshold report Meta's guidance secondhand. Check the ad set requirements and the learning status labels in your own account before building a structure around them, because the names and limits in Ads Manager change more often than the underlying mechanics do.
 
