@@ -20,7 +20,7 @@ Take an illustrative store with an average order value of $60 and a 50% gross ma
 
 Now offer $8 of store credit on each side instead of cash. Talkable notes that store credit only costs what customers redeem, so its cost is face value multiplied by your redemption rate. Assume 60% of credit gets redeemed (an illustrative figure; use your own once you have it): each side costs $4.80 and the pair costs $9.60. That drops break-even order value to $19.20, and roughly $20 of the original $30 of profit survives.
 
-Same perceived generosity, a very different outcome. Talkable's own guardrail is to keep total reward cost under half of gross profit per order, leaving room for everything else the channel has to pay for.
+Same perceived generosity, a very different outcome. Talkable's own guardrail is to keep total reward cost under half of gross profit per order, leaving room for everything else the channel has to pay for. Setting that break-even point correctly depends on [ROI targets built from your own margin](/blog/ecommerce-roi-benchmarks) rather than a published average.
 
 ## What does each referral reward actually cost per referral?
 
