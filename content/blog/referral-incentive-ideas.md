@@ -93,7 +93,7 @@ The arithmetic is only as good as its inputs, and four things break it.
 
 **A program nobody sees costs nothing and earns nothing.** [LaunchMyStore](https://launchmystore.io/blog/ecommerce-referral-programs-brand-advocates), citing Extole, reports that poor promotion, not the reward itself, is the top reason referral programs fail. The ask has to live somewhere customers already are: the order confirmation, the post-delivery email, the account page. If you already send a post-purchase sequence, the [review request email template](/blog/review-request-email-template) covers when to send that message after delivery.
 
-One more cost to budget: the app itself. [Smile.io's comparison of Shopify referral apps](https://smile.io/learn/best-referral-program-apps-for-shopify) splits pricing into two models: flat pricing by monthly order volume, or a monthly fee plus a success fee on referral sales (ReferralCandy's entry plan, for example, is $9 a month plus a 10.5% success fee). A success fee grows with every referral sale, so on a thin margin it becomes a second reward you did not plan for.
+One more cost to budget: the app itself. [Smile.io's comparison of Shopify referral apps](https://smile.io/learn/best-referral-program-apps-for-shopify) splits pricing into two models: flat pricing by monthly order volume, or a monthly fee plus a success fee on referral sales (ReferralCandy's entry plan, for example, is $9 a month plus a 10.5% success fee). A success fee grows with every referral sale, so on a thin margin it becomes a second reward you did not plan for. Run it through the same monthly check as the rest of your stack, which our guide to [the best Shopify apps for a lean team](/blog/best-shopify-apps) sets out.
 
 ## Frequently asked questions
 
