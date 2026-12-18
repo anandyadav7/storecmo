@@ -80,7 +80,7 @@ If you are working with a limited budget, the sequencing matters as much as the 
 
 ## Step 4: Build the calendar around the store's rhythm
 
-A content calendar that starts from "what should we post" produces filler. Start instead from the store's own rhythm: seasonality in your category, product launches and restocks, the promotional moments you have decided to participate in, and the educational questions customers ask before they buy.
+A content calendar that starts from "what should we post" produces filler. Start instead from the store's own rhythm: seasonality in your category, product launches and restocks, the promotional moments you have decided to participate in, and the educational questions customers ask before they buy. When the moment is a product launch, our guide to [when a press release for a product launch is worth writing](/blog/product-launch-press-release) covers whether press outreach belongs in it at all.
 
 A simple structure for a quarter:
 
