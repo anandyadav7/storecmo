@@ -20,7 +20,7 @@ Google Ads records a purchase it can tie back to an ad click and credits it to t
 
 Refunds widen the gap against Shopify's net figures: Crowe notes that a refunded or cancelled order stays counted as a Google Ads conversion, while Shopify's net figures drop it.
 
-A gap between the two platforms is normal. The question worth answering is how wide it can get before it stops being attribution and starts being a broken event, which the comparison below is built to answer.
+A gap between the two platforms is normal. The question worth answering is how wide it can get before it stops being attribution and starts being a broken event, which the comparison below is built to answer. The same reconciliation question applies on the Meta side, where the [Conversions API for Shopify](/blog/conversions-api-shopify) covers whether the server-side events reaching ads are trustworthy.
 
 ## Which numbers do you compare, and over what window?
 
