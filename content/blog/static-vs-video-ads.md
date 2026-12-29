@@ -67,7 +67,7 @@ Whether the weekly video output TikTok Shop demands is worth the trade is a sepa
 
 We'd give cold prospecting the video and keep retargeting, catalog and lifecycle ads on statics, matching the format to what each ad has to do.
 
-We'd put video at cold prospecting, where the viewer has not seen the product and footage can show it used, sized or worn. Short-video placements also leave you no choice.
+We'd put video at cold prospecting, where the viewer has not seen the product and footage can show it used, sized or worn. Short-video placements also leave you no choice. For organic product video, [Instagram Reels for products](/blog/instagram-reels-for-products) narrows the filming to two formats scripted from your reviews.
 
 Retargeting and catalog ads lean static. The viewer already knows the product; the job is identification and a nudge. Google's [title guidance](https://support.google.com/merchants/answer/6324415?hl=en) is built on exactly that need: its example is a store listing seven curtains on one landing page, where a specific title helps a shopper quickly pick out the one they were looking at.
 

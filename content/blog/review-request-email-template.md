@@ -82,7 +82,7 @@ Cut anything else. A second product, a discount banner, a social row: each one i
 
 Change one element per variant and leave the rest alone.
 
-**Photo or UGC request.** Change the ask and the button, not the timing. The sentence becomes a request for a photo of the product in use, and the button says so. Offering to feature the photo costs nothing and often does the work an incentive would. Keep the same review link behind the button.
+**Photo or UGC request.** Change the ask and the button, not the timing. The sentence becomes a request for a photo of the product in use, and the button says so. Offering to feature the photo costs nothing and often does the work an incentive would. Keep the same review link behind the button. Specific reviews double as video scripts; [Instagram Reels for products](/blog/instagram-reels-for-products) shows how to turn one into a reel.
 
 **Repeat buyer.** Change the opening line only. Someone on their fourth order does not need to be told the parcel shipped; they need acknowledging as a returning customer. Identifying that segment honestly is harder than it looks, and the measurement window changes the answer, which is what our post on [repeat purchase rate benchmarks most stores misread](/blog/repeat-purchase-rate-benchmarks) works through for Shopify data.
 
